@@ -1,0 +1,6 @@
+{
+  "name": "Sego Gandul Mak Nyus",
+  "description": "Landing page promosi kuliner tradisional khas Pati, Jawa Tengah dengan gaya modern, hangat, dan interaktif.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
